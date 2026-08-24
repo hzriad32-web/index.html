@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>رياض | روابط التواصل</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, Tahoma, sans-serif;
+      background: radial-gradient(circle at top, #26133f, #080914 55%, #130719);
+      color: white;
+      padding: 20px;
+    }
+    .card {
+      width: min(100%, 430px);
+      padding: 42px 24px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,.18);
+      border-radius: 28px;
+      background: rgba(10, 10, 22, .82);
+      box-shadow: 0 0 45px rgba(162, 60, 255, .18);
+    }
+    .avatar {
+      width: 110px; height: 110px;
+      margin: 0 auto 22px;
+      border-radius: 50%;
+      display: grid; place-items: center;
+      font-size: 54px; font-weight: bold;
+      border: 3px solid #a53cff;
+      box-shadow: 0 0 28px rgba(165,60,255,.55);
+    }
+    h1 { margin: 0; font-size: 38px; }
+    p { color: #c8c8d0; margin: 12px 0 28px; }
+    .links { display: grid; gap: 14px; }
+    .social {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      padding: 19px;
+      border-radius: 18px;
+      color: white;
+      text-decoration: none;
+      font-size: 21px;
+      font-weight: bold;
+      transition: transform .2s, filter .2s;
+    }
+    .social:hover { transform: scale(1.03); filter: brightness(1.1); }
+    .instagram {
+      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+    }
+    .facebook {
+      background: linear-gradient(135deg, #0866ff, #1877f2, #42a5f5);
+    }
+    .icon { font-size: 27px; }
+    footer { margin-top: 35px; color: #a8a8b5; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="avatar">R</div>
+    <h1>رياض</h1>
+    <p>مرحباً بك في صفحتي</p>
+
+    <div class="links">
+      <a class="social instagram"
+         href="https://www.instagram.com/riad_hz_?igsi=ZmQ4c3VsMTgzdzdv"
+         target="_blank" rel="noopener">
+        <span class="icon">◎</span>
+        Instagram
+      </a>
+
+      <a class="social facebook"
+         href="https://www.facebook.com/riad.hamaz"
+         target="_blank" rel="noopener">
+        <span class="icon">f</span>
+        Facebook
+      </a>
+    </div>
+
+    <footer>شكراً لزيارتك ❤️</footer>
+  </main>
+</body>
+</html>
